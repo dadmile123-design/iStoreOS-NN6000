@@ -246,3 +246,22 @@ CONFIG_NSS_DRV_WIFI_MESH_ENABLE=y
 
 # Docker macvlan NSS offload: ECM auto-enables ECM_INTERFACE_MACVLAN_ENABLE=y
 CONFIG_PACKAGE_kmod-macvlan=y
+# --- DJI QDC507 4G SIP voice (USB UAC audio + ALSA + ADB) ---
+CONFIG_PACKAGE_kmod-sound-core=y
+CONFIG_PACKAGE_kmod-usb-audio=y
+CONFIG_PACKAGE_alsa-lib=y
+CONFIG_PACKAGE_alsa-utils=y
+CONFIG_PACKAGE_adb=y
+CONFIG_PACKAGE_usbutils=y
+
+# --- Audio decoding & media streaming (FFmpeg full + SoX + udpxy + MiniDLNA) ---
+# CONFIG_PACKAGE_libffmpeg-mini is not set
+# CONFIG_PACKAGE_libffmpeg-audio-dec is not set
+CONFIG_PACKAGE_libffmpeg-full=y
+CONFIG_PACKAGE_ffmpeg=y
+CONFIG_PACKAGE_ffprobe=y
+CONFIG_PACKAGE_sox=y
+CONFIG_PACKAGE_udpxy=y
+CONFIG_PACKAGE_luci-app-udpxy=y
+CONFIG_PACKAGE_minidlna=y
+CONFIG_PACKAGE_luci-app-minidlna=y
